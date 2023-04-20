@@ -6,8 +6,8 @@ The main lecture in the class includes the following sections:
 
 1. Setting up Qiskit and other packages
 2. Learning about composing gates and circuits and preparing Bell state
-3. Noisy simulation with Aer
-4. Setting up you IBM Q account and running GHZ state on real hardware
+3. Noisy simulation with Aer Simulator
+4. Setting up your IBM Q account and measuring GHZ state on real hardware
 5. Variatioanl quantum algorithms 
 6. Solving Maxcut problem using QAOA
 
